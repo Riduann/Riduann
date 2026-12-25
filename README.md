@@ -1,4 +1,4 @@
-Hi there 👋
+**Hi there 👋**
 
 I'm Riduan, Geophysical Engineering graduate with hands-on experience in oil and gas exploration and subsurface evaluation at Pertamina Hulu Energi and Pertamina EP. 
 
